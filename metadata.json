@@ -1,0 +1,5 @@
+{
+  "name": "Copy of QuizGenius AI",
+  "description": "An advanced flashcard study tool mimicking Quizlet features, integrated with Gemini AI for real-time tutoring and local Excel/CSV import support.",
+  "requestFramePermissions": []
+}
